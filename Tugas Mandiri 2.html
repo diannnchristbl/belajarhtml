@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulir Pendaftaran</title>
+
+  <style>
+    /* === GAYA UMUM === */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(to right, #f9f0ff, #dbeafe);
+      margin: 0;
+      padding: 0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #4b0082;
+      margin-top: 30px;
+      text-shadow: 1px 1px 2px #ccc;
+    }
+
+    /* === FORM CONTAINER === */
+    form {
+      width: 60%;
+      margin: 30px auto;
+      background-color: #fff;
+      padding: 20px 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 10px;
+      vertical-align: top;
+    }
+
+    td.label {
+      background-color: #ffc0cb; /* pink */
+      font-weight: bold;
+      width: 25%;
+    }
+
+    td.separator {
+      background-color: #dda0dd; /* purple */
+      text-align: center;
+      width: 5%;
+    }
+
+    td.input {
+      background-color: #90ee90; /* light green */
+      width: 70%;
+    }
+
+    /* === INPUT STYLE === */
+    input[type="text"],
+    input[type="password"],
+    input[type="date"],
+    select,
+    textarea {
+      width: 90%;
+      padding: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin-right: 5px;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    /* === TOMBOL === */
+    .button-container {
+      text-align: center;
+      padding-top: 15px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      background-color: #4b0082;
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      margin: 5px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #6a0dad;
+    }
+
+    input[type="reset"]:hover {
+      background-color: #8b0000;
+    }
+
+    /* === RESPONSIVE === */
+    @media screen and (max-width: 768px) {
+      form {
+        width: 90%;
+        padding: 15px;
+      }
+      td.label, td.separator, td.input {
+        display: block;
+        width: 100%;
+      }
+      td.separator {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Formulir Pendaftaran</h2>
+
+  <form method="post" action="">
+    <table>
+      <tr>
+        <td class="label">Nama</td>
+        <td class="separator">:</td>
+        <td class="input"><input type="text" name="nama" placeholder="Masukkan nama lengkap"></td>
+      </tr>
+
+      <tr>
+        <td class="label">Password</td>
+        <td class="separator">:</td>
+        <td class="input"><input type="password" name="password" placeholder="Masukkan password"></td>
+      </tr>
+
+      <tr>
+        <td class="label">Tanggal Lahir</td>
+        <td class="separator">:</td>
+        <td class="input"><input type="date" name="tanggal_lahir"></td>
+      </tr>
+
+      <tr>
+        <td class="label">Jenis Kelamin</td>
+        <td class="separator">:</td>
+        <td class="input">
+          <label><input type="radio" name="gender" value="Laki-laki"> Laki-laki</label>
+          <label><input type="radio" name="gender" value="Perempuan"> Perempuan</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="label">Jurusan</td>
+        <td class="separator">:</td>
+        <td class="input">
+          <select name="jurusan">
+            <option value="">-- Pilih Jurusan --</option>
+            <option value="RPL">RPL</option>
+            <option value="DKV">DKV</option>
+            <option value="TKJ">TKJ</option>
+            <option value="PH">PH</option>
+            <option value="TG">TG</option>
+            <option value="TL">TL</option>
+            <option value="TM">TM</option>
+            <option value="ANIM">ANIM</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="label">Hobi</td>
+        <td class="separator">:</td>
+        <td class="input">
+          <label><input type="checkbox" name="hobi" value="Football"> Football</label>
+          <label><input type="checkbox" name="hobi" value="Traveling"> Traveling</label>
+          <label><input type="checkbox" name="hobi" value="Blogging"> Blogging</label><br>
+          <label><input type="checkbox" name="hobi" value="Music"> Music</label>
+          <label><input type="checkbox" name="hobi" value="Adventure"> Adventure</label>
+          <label><input type="checkbox" name="hobi" value="Lainnya"> Lainnya</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td class="label">Alamat</td>
+        <td class="separator">:</td>
+        <td class="input">
+          <textarea name="alamat" cols="30" rows="5" placeholder="Masukkan alamat lengkap"></textarea>
+        </td>
+      </tr>
+    </table>
+
+    <div class="button-container">
+      <input type="submit" value="Kirim">
+      <input type="reset" value="Reset">
+    </div>
+  </form>
+</body>
+</html>
